@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secret Surprise 💖</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ffd6e7,#fff0f7);
+font-family:Arial;
+overflow:hidden;
+}
+
+.box{
+background:white;
+padding:35px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 0 20px pink;
+z-index:10;
+}
+
+h2{
+color:#ff4f8b;
+}
+
+input{
+padding:12px;
+border-radius:10px;
+border:2px solid hotpink;
+outline:none;
+width:220px;
+}
+
+button{
+margin-top:15px;
+padding:10px 25px;
+border:none;
+border-radius:20px;
+background:#ff4f8b;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff1975;
+}
+
+.heart{
+position:absolute;
+bottom:-20px;
+font-size:25px;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+opacity:1;
+}
+
+100%{
+transform:translateY(-110vh);
+opacity:0;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>🔒 Secret Surprise 🧸</h2>
+
+<p>Enter Password 💖</p>
+
+<input
+type="password"
+id="pass"
+placeholder="Password">
+
+<br>
+
+<button onclick="check()">
+
+Open 🎀
+
+</button>
+
+</div>
+
+<script>
+
+function check(){
+
+let password=document.getElementById("pass").value;
+
+if(password=="pookie1101"){
+
+window.location.href="surprise.html";
+
+}
+
+else{
+
+alert("Wrong Password 🥺");
+
+}
+
+}
+
+for(let i=0;i<25;i++){
+
+let heart=document.createElement("div");
+
+heart.innerHTML="💖";
+
+heart.className="heart";
+
+heart.style.left=Math.random()*100+"%";
+
+heart.style.animationDuration=(5+Math.random()*5)+"s";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>
